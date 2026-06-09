@@ -1,6 +1,6 @@
 {
-  "apiBases": ["https://api.ear2hear.app/prod"],
+  "apiBases": ["https://api.ear2hear.app/prod", "https://api.tingshu.xyz/prod"],
   "audioBases": [],
-  "frontendDomains": ["https://keting.app"],
-  "ts": "2026-06-09"
+  "frontendDomains": ["https://keting.app", "https://tingshu.xyz"],
+  "ts": "2026-06-09T20:00:00Z"
 }
