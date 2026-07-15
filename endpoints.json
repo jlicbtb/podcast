@@ -1,5 +1,12 @@
 {
-  "apiBases": ["https://api.ear2hear.app/prod", "https://api.tingshu.xyz/prod"],
-  "audioBases": [],
-  "ts": "2026-06-09T21:00:00Z"
+  "apiBases": [
+    "https://api.ear2hear.app/prod",
+    "https://api.tingshu.xyz/prod"
+  ],
+  "audioBases": [
+    "https://cdn.tingshu.xyz",
+    "https://cdn.ear2hear.app"
+  ],
+  "ts": "2026-07-15T05:02:44.056Z",
+  "sig": "Ztv1mX4+rbDORJOHcamdQ2d50IZX3twU+d1/hUOXGmG8TloivZ2JP+Tf9oDHBsy06sLn5jN3DlG77w9+gS+Mzg=="
 }
